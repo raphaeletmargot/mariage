@@ -706,7 +706,7 @@ window.guestInvitations = [
   },
   {
     "firstName": "Guillaume",
-    "lastName": "Eyge",
+    "lastName": "Lafitte",
     "site": 1
   },
   {
