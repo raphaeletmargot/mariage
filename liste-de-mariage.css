@@ -20,14 +20,21 @@ body[data-page="honeymoon"] .contribution h2 { margin: 0; color: var(--fig-plum)
 body[data-page="honeymoon"] .contribution-copy { margin: 0; font-size: 16px; line-height: 1.75; }
 body[data-page="honeymoon"] .contribution-copy p { margin: 0; }
 body[data-page="honeymoon"] .contribution-copy p + p { margin-top: 14px; }
-body[data-page="honeymoon"] .pot-pending { padding: 1px 6px; background: #d9846b33; color: var(--fig-plum); font-size: 11px; font-weight: 700; white-space: nowrap; }
+body[data-page="honeymoon"] .contribution-note { grid-column: 1 / -1; margin: -18px 0 0; font-size: 16px; line-height: 1.75; }
+body[data-page="honeymoon"] .pot-options { margin: 10px 0 14px; padding-left: 22px; }
+body[data-page="honeymoon"] .pot-options li + li { margin-top: 12px; }
+body[data-page="honeymoon"] .pot-options a { color: var(--fig-plum); word-break: break-all; }
+body[data-page="honeymoon"] .bank-details { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; margin: 6px 0 0; font-size: .92em; }
+body[data-page="honeymoon"] .bank-details dt { font-weight: 700; color: var(--fig-plum); }
+body[data-page="honeymoon"] .bank-details dd { margin: 0; font-variant-numeric: tabular-nums; }
+body[data-page="honeymoon"] .wero-qr { display: block; width: 160px; height: auto; margin-top: 8px; border-radius: 8px; }
 body[data-page="honeymoon"] .honeymoon-footer { margin-top: 0; }
 @media (max-width: 760px) {
   body[data-page="honeymoon"] .honeymoon-wrap { padding-bottom: 48px; }
   body[data-page="honeymoon"] .honeymoon-intro { padding: 52px 0 38px; }
   body[data-page="honeymoon"] .honeymoon-intro h1 { font-size: 44px; }
   body[data-page="honeymoon"] .honeymoon-copy { font-size: 14px; }
-  body[data-page="honeymoon"] .trip-route, body[data-page="honeymoon"] .contribution-copy { font-size: 14px; }
+  body[data-page="honeymoon"] .trip-route, body[data-page="honeymoon"] .contribution-copy, body[data-page="honeymoon"] .contribution-note { font-size: 14px; }
   body[data-page="honeymoon"] .trip-details { grid-template-columns: 1fr; gap: 13px; margin: 25px 0 36px; }
   body[data-page="honeymoon"] .trip-duration { font-size: 27px; }
   body[data-page="honeymoon"] .trip-deco { max-width: 240px; margin-top: 12px; }
