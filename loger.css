@@ -26,6 +26,8 @@ body[data-page="loger"] .cost-list strong { color: #f0ad98; font-size: 16px; }
 body[data-page="loger"] .free-nights { margin: 18px 0 0; color: white; font-size: 13px; font-style: italic; line-height: 1.65; }
 body[data-page="loger"] .lodging-nearby { padding: 48px 0 68px; }
 body[data-page="loger"] .lodging-nearby p { max-width: 690px; margin: 0; font-size: 14px; line-height: 1.7; }
+body[data-page="loger"] .lodging-nearby a { color: var(--fig-plum); font-weight: 700; text-underline-offset: 3px; }
+body[data-page="loger"] .lodging-nearby a:hover { color: var(--moss); }
 body[data-page="loger"] .list-pending { padding: 1px 6px; color: var(--fig-plum); background: #d9846b24; font-size: 11px; font-weight: 700; white-space: nowrap; }
 body[data-page="loger"] .lodging-footer { margin-top: 0; }
 @media (max-width: 760px) {
